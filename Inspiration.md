@@ -1,0 +1,7 @@
+* [Dan Eden](http://daneden.me)
+* [Johnnie Hallman](http://destroytoday.com)
+* [Brandon Makes](http://brandonmakes.com)
+* [Frank Chimero](http://frankchimero.com/blog/)
+* [Another](http://ofanother.com)
+* [Russ Maschmeyer](http://www.strangenative.com)
+* [Klare Frank](http://klare.io)
