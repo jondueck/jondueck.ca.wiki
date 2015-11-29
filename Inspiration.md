@@ -11,3 +11,4 @@
 * [Ben Ashman](http://benashman.me)
 * [Alec Dudson](http://www.alecdudson.co.uk)
 * [Ethan Turkeltaub](http://ethnt.me)
+* [Cole Peters](https://blog.colepeters.com)
