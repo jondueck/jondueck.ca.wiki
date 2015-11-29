@@ -9,3 +9,5 @@
 * [Martin Hage](http://www.martinehage.com)
 * [Roger Dario](http://rogerdario.com/work)
 * [Ben Ashman](http://benashman.me)
+* [Alec Dudson](http://www.alecdudson.co.uk)
+* [Ethan Turkeltaub](http://ethnt.me)
